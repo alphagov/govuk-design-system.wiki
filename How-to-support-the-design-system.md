@@ -1,10 +1,8 @@
 This guide explains how to support the day-to-day running of the design system.
 
-Here's what you should do each day.
+## 1. Monitor our support channels
 
-# Monitor the support channels
-
-You should check these channel regularly throughout the day:
+Check these channels regularly throughout the day:
 
 - [Google Groups - Digital Service Designers](https://groups.google.com/a/digital.cabinet-office.gov.uk/forum/#!forum/digital-service-designers)
 - [Slack - UK Government Digital # Design](https://ukgovernmentdigital.slack.com/messages#design)
@@ -15,12 +13,12 @@ If there’s any activity, consider:
 
 - is there something in the design system that can help this person?
 - can I or someone I know help this person?
-- could this person contribute to the design system?
-- could I write up this activity in the design system?
+- could this person contribute something to the design system?
+- could I write up this discussion in the design system?
 
 For example, if someone reports a problem they’ve observed in user research with a particular pattern, encourage them to raise this as an issue on GitHub, or offer to do this for them.
 
-# Respond to issues and pull requests on GitHub
+## 2. Respond to issues and pull requests on GitHub
 
 You should respond as soon as possible to issues and pull requests raised on Github, even if it’s just to thank that person for their contribution.
 
@@ -34,13 +32,13 @@ First, make sure that the issue or pull request has been labelled, as follows:
 
 If the issue or pull request is something you feel you can deal with yourself, please do so.
 
-If you'd like a second opinion, [ask the GOV.UK Design System Working Group](https://ukgovernmentdigital.slack.com/messages#govukdesignsystemworkinggroup)
+If you'd like a second opinion, [ask the GOV.UK Design System Working Group on Slack](https://ukgovernmentdigital.slack.com/messages#govukdesignsystemworkinggroup)
 
 You can also label issues and pull requests as 'for-working-group'. The design system working group will then review it at the next opportunity. If the person asking the question is on Github, mention them in the issue so they can be notified when there’s a response.
 
-# Tell users about updates to the design system
+## 3. Tell users about updates to the design system
 
-Once a week you should post to the Digital Service Designers group and the Design and Frontend Slack channels, announcing any updates to the design system.
+Once a week you should post to the [Digital Service Designers](https://groups.google.com/a/digital.cabinet-office.gov.uk/forum/#!forum/digital-service-designers) group and the [Design]((https://ukgovernmentdigital.slack.com/messages#design)) and [Frontend]((https://ukgovernmentdigital.slack.com/messages#design)) Slack channels, announcing any updates to the design system.
 
 This includes new features or new or significantly updated styles, components or patterns.
 
