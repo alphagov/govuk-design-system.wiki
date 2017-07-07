@@ -1,0 +1,47 @@
+This guide explains how to add a new style, component or pattern to the design system.
+
+## 1​ Before you start
+
+Before you start working on something, check that it's not already in the design system.
+
+If it's not there, check our project board - it might be in our backlog or being worked on (in which case, please offer to help).
+
+If it's not on our project board, please add it to the 'ideas' column. The design system working group will review new ideas regularly and move them to the backlog if they meet the following criteria.
+
+- it’s unique: it doesn’t already exist in the design system
+- it’s useful: it's needed across multiple government services
+
+Once something is in the backlog it's safe to start working on it.
+
+​## 2.​ Once you’ve started
+
+Once you’ve started work, move the issue from the backlog to the ‘in-progress’ column.
+
+Use the issue as a place to:
+
+- publish work in progress
+- record the results of research
+- invite feedback from the community
+- let people know when the work will be done
+
+Before the work is published in the design system it must be:
+
+- tested: with users in a prototype or service
+- standardised: to meet our design, code, content and accessibility criteria
+
+### Experimental work
+
+If a something has not yet been shown to work in multiple services it should be marked as experimental. Use the templates in the content guidelines to do this.
+
+## 3​. Publishing your work
+
+Once you’re ready you can submit your work for publishing. 
+
+There are 2 ways you can do this:
+
+- as a pull request on GitHub
+- by marking the issue with the ‘ready’ tag
+
+Once your work has been submitted it’ll be reviewed by the design system working group.
+
+If it meets the acceptance criteria, the panel will approve the work and it will be published in the design system. If it doesn't yet meet the criteria, they will make recommendations to improve it as needed.
