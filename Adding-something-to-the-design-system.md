@@ -1,19 +1,19 @@
-This guide explains how to add a new style, component or pattern to the design system.
+This guide explains how to add something to the design system.
 
-## 1​ Before you start
+## 1​. Before you start
 
 Before you start working on something, check that it's not already in the design system.
 
-If it's not there, check our project board - it might be in our backlog or being worked on (in which case, please offer to help).
+If it's not there, [check our project board](https://github.com/alphagov/govuk-design-system/projects/1) - it might be in our backlog or being worked on (in which case, please offer to help).
 
 If it's not on our project board, please add it to the 'ideas' column. The design system working group will review new ideas regularly and move them to the backlog if they meet the following criteria.
 
-- it’s unique: it doesn’t already exist in the design system
-- it’s useful: it's needed across multiple government services
+- **it’s unique:** it doesn’t already exist in the design system
+- **it’s useful:** it's needed across multiple government services
 
-Once something is in the backlog it's safe to start working on it.
+Once something is in the backlog you can start working on it.
 
-​## 2.​ Once you’ve started
+****## ​2.​ Once you’ve started****
 
 Once you’ve started work, move the issue from the backlog to the ‘in-progress’ column.
 
@@ -40,8 +40,8 @@ Once you’re ready you can submit your work for publishing.
 There are 2 ways you can do this:
 
 - as a pull request on GitHub
-- by marking the issue with the ‘ready’ tag
+- by moving the issue into the 'Ready' column on the project board.
 
 Once your work has been submitted it’ll be reviewed by the design system working group.
 
-If it meets the acceptance criteria, the panel will approve the work and it will be published in the design system. If it doesn't yet meet the criteria, they will make recommendations to improve it as needed.
+If it meets the acceptance criteria, the panel will approve the work and it will be published in the design system. If it doesn't yet meet the criteria, they will make recommendations as to what to do.
