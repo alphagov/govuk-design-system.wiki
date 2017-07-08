@@ -2,11 +2,11 @@ We welcome all contributions to the design system.
 
 Here's how you can help:
 
-- [Raise an issue](#)
-- [Join a discussion](#)
-- [Contribute to a pattern](#)
-- [Suggest a new pattern](#)
-- [Develop a new pattern](#)
+- [Raise an issue](https://github.com/alphagov/govuk-design-system/wiki/Contributing-to-the-design-system#raise-an-issue)
+- [Join a discussion](https://github.com/alphagov/govuk-design-system/wiki/Contributing-to-the-design-system#join-a-discussion)
+- [Contribute to a pattern](https://github.com/alphagov/govuk-design-system/wiki/Contributing-to-the-design-system#contribute-to-a-pattern)
+- [Suggest a new pattern](https://github.com/alphagov/govuk-design-system/wiki/Contributing-to-the-design-system#suggest-a-new-pattern)
+- [Develop a new pattern](https://github.com/alphagov/govuk-design-system/wiki/Contributing-to-the-design-system#develop-a-new-pattern)
 
 ---
 
