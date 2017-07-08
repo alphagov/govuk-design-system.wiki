@@ -1,4 +1,4 @@
-This guide explains how to add something to the design system.
+This guide explains how to contribute a new style, component or pattern to the design system.
 
 ## 1​. Before you start
 
