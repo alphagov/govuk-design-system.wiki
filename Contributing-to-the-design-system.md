@@ -1,43 +1,42 @@
 We welcome all contributions to the design system.
 
-You can help by:
+Here's how you can help:
 
-# 1. Raising an issue
-
-If you spot something that's wrong with the design system, whether it's a bug or a typo, you can let us know by [raising an issue](https://github.com/alphagov/govuk-design-system/issues).
-
-# 2. Joining a discussion
-
-Every page of the design system has an associated discussion on GitHub. You'll find these in the [discussions project](https://github.com/alphagov/govuk-design-system/projects/2).
-
-# 3. Contributing to an existing pattern
-
-# 4. Suggesting a new pattern
-
-If you have an idea for a new pattern you can suggest it by adding it to the 'ideas' column of our [delivery project](https://github.com/alphagov/govuk-design-system/projects/1).
-
-Remember to check that it doesn't already exist first.
-
-# 5. Developing a new pattern
+- [Raise an issue](#)
+- [Join a discussion](#)
+- [Contribute to a pattern](#)
+- [Suggest a new pattern](#)
+- [Develop a new pattern](#)
 
 ---
 
-## Before you start
+## Raise an issue
 
-Before you start working on something, check that it's not already in the design system.
+If you spot a bug, typo or usability problem you can let us know by [raising an issue](https://github.com/alphagov/govuk-design-system/issues).
 
-If it's not there, [check our project board](https://github.com/alphagov/govuk-design-system/projects/1) - it might be in our backlog or being worked on (in which case, please offer to help).
+## Join a discussion
 
-If it's not on our project board, please add it to the 'ideas' column. The design system working group will review new ideas regularly and move them to the backlog if they meet the following criteria.
+Every page of the design system has an associated discussion on GitHub. You'll find these in the [discussions project](https://github.com/alphagov/govuk-design-system/projects/2).
 
-- **it’s unique:** it doesn’t already exist in the design system
-- **it’s useful:** it's needed across multiple government services
+## Contribute to a pattern
 
-Once something is in the backlog you can start working on it.
+You can contribute directly to a style, component or pattern by [raising a pull request](https://github.com/alphagov/govuk-design-system/pulls).
 
-## ​Once you’ve started
+## Suggest a new pattern
 
-Once you’ve started work, move the issue from the backlog to the ‘in-progress’ column.
+You can suggest a new style, component or pattern by adding it to the 'ideas' column of our [delivery project board](https://github.com/alphagov/govuk-design-system/projects/1).
+
+The [design system working group](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-working-group) regularly review suggestions and move them to the backlog if they meet the following criteria.
+
+- **unique:** it doesn’t already exist in the design system or delivery project board
+- **useful:** it's needed across multiple government services
+- **reusable:** it could be used in multiple contexts
+
+## Develop a new pattern
+
+Once a pattern is on our backlog it can start to be developed.
+
+Once you’ve started work, move the issue from the 'backlog' to the ‘in progress’ column.
 
 Use the issue as a place to:
 
@@ -48,14 +47,14 @@ Use the issue as a place to:
 
 Before the work is published in the design system it must be:
 
-- tested: with users in a prototype or service
-- standardised: to meet our design, code, content and accessibility criteria
+- **tested:** with users in a prototype or service
+- **standardised:** to meet our design, code, content and accessibility criteria
 
 ### Experimental work
 
 If a something has not yet been shown to work in multiple services it should be marked as experimental. Use the templates in the content guidelines to do this.
 
-## Publishing your work
+### Publishing your work
 
 Once you’re ready you can submit your work for publishing. 
 
