@@ -4,3 +4,4 @@
 
 * [Adding something to the design system](https://github.com/alphagov/govuk-design-system/wiki/Adding-something-to-the-design-system)
 * [Supporting the design system](https://github.com/alphagov/govuk-design-system/wiki)
+* [The design system working group](https://github.com/alphagov/govuk-design-system/wiki/The-Design-System-Working-Group)
