@@ -1,4 +1,4 @@
-The design system working group is an independent panel of designers and developers from government departments.
+The design system working group is an independent panel of designers and developers from different government departments.
 
 ## Purpose of the group
 
