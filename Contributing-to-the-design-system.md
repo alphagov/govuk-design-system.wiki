@@ -2,9 +2,9 @@ We welcome all contributions to the design system.
 
 You can help by:
 
-# 1. Raising issues and bug reports
+# 1. Raising an issue
 
-If you spot something that's wrong with the design system, whether it's faulty code or a typo, you can let us know by [raising an issue](https://github.com/alphagov/govuk-design-system/issues).
+If you spot something that's wrong with the design system, whether it's a bug or a typo, you can let us know by [raising an issue](https://github.com/alphagov/govuk-design-system/issues).
 
 # 2. Joining a discussion
 
