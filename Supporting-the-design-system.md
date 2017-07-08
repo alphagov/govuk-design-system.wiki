@@ -1,8 +1,8 @@
-The design system is supported day-to-day by the [design system team](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-team). However, we welcome any assistance by the community.
+The design system is supported day-to-day by the [design system team](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-team). We also welcome offers of support from the community.
 
-This guide explains how to support the day-to-day running of the design system.
+## How to support the design system
 
-## 1. Monitor our support channels
+### 1. Monitor our support channels
 
 Check these channels regularly throughout the day:
 
@@ -20,7 +20,7 @@ If there’s any activity, consider:
 
 For example, if someone reports a problem they’ve observed in user research with a particular pattern, encourage them to raise this as an issue on GitHub, or offer to do this for them.
 
-## 2. Respond to issues and pull requests on GitHub
+### 2. Respond to issues and pull requests on GitHub
 
 You should respond as soon as possible to issues and pull requests raised on Github, even if it’s just to thank that person for their contribution.
 
@@ -38,7 +38,7 @@ If you'd like a second opinion, [contact the design system working group on Slac
 
 You can also label issues and pull requests as 'for-working-group'. The design system working group will then review it at the next opportunity. If the person asking the question is on Github, mention them in the issue so they can be notified when there’s a response.
 
-## 3. Tell users about updates to the design system
+### 3. Tell users about updates to the design system
 
 Once a week you should post to the [Digital Service Designers](https://groups.google.com/a/digital.cabinet-office.gov.uk/forum/#!forum/digital-service-designers) group and the [Design]((https://ukgovernmentdigital.slack.com/messages#design)) and [Frontend]((https://ukgovernmentdigital.slack.com/messages#design)) Slack channels, announcing any updates to the design system.
 
