@@ -13,7 +13,7 @@ If it's not on our project board, please add it to the 'ideas' column. The desig
 
 Once something is in the backlog you can start working on it.
 
-****## ​2.​ Once you’ve started****
+## ​2.​ Once you’ve started
 
 Once you’ve started work, move the issue from the backlog to the ‘in-progress’ column.
 
