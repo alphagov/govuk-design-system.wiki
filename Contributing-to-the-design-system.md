@@ -16,7 +16,7 @@ If you spot a bug, typo or usability problem you can let us know by [raising an 
 
 ## Join a discussion
 
-Every page of the design system has an associated discussion on GitHub. You'll find these in the [discussions project](https://github.com/alphagov/govuk-design-system/projects/2).
+Every page of the design system has an associated discussion on GitHub. You'll find these in the [Discussions project board](https://github.com/alphagov/govuk-design-system/projects/2).
 
 ## Contribute to a pattern
 
