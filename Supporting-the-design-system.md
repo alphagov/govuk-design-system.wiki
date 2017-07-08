@@ -32,7 +32,7 @@ First, make sure that the issue or pull request has been labelled, as follows:
 
 If the issue or pull request is something you feel you can deal with yourself, please do so.
 
-If you'd like a second opinion, [ask the GOV.UK Design System Working Group on Slack](https://ukgovernmentdigital.slack.com/messages#govukdesignsystemworkinggroup)
+If you'd like a second opinion, [contact the design system working group on Slack](https://ukgovernmentdigital.slack.com/messages#govukdesignsystemworkinggroup)
 
 You can also label issues and pull requests as 'for-working-group'. The design system working group will then review it at the next opportunity. If the person asking the question is on Github, mention them in the issue so they can be notified when there’s a response.
 
