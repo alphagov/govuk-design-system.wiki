@@ -1,6 +1,26 @@
-This guide explains how to contribute a new style, component or pattern to the design system.
+We welcome all contributions to the design system.
 
-## 1​. Before you start
+You can help by:
+
+# 1. Raising issues and bug reports
+
+If you spot something that's wrong with the design system, whether it's faulty code or a typo, you can let us know by [raising an issue](https://github.com/alphagov/govuk-design-system/issues).
+
+# 2. Discussing specific styles, components or patterns
+
+Every element of the design system has an associated discussion on GitHub. You'll find these in the [Discussions project](https://github.com/alphagov/govuk-design-system/projects/2) (and linked to from the design system itself).
+
+We're particularly keen to hear about any research you've done relating to a specific part of the design system.
+
+# 3. Suggesting new styles, components or patterns
+
+If you have an idea for a new style, component or pattern you can suggest it by adding it to the 'ideas' column of our [delivery project](https://github.com/alphagov/govuk-design-system/projects/1).
+
+Remember to check that it doesn't already exist first.
+
+# 4. Developing new styles, components or patterns
+
+## Before you start
 
 Before you start working on something, check that it's not already in the design system.
 
@@ -13,7 +33,7 @@ If it's not on our project board, please add it to the 'ideas' column. The desig
 
 Once something is in the backlog you can start working on it.
 
-## ​2.​ Once you’ve started
+## ​Once you’ve started
 
 Once you’ve started work, move the issue from the backlog to the ‘in-progress’ column.
 
@@ -33,7 +53,7 @@ Before the work is published in the design system it must be:
 
 If a something has not yet been shown to work in multiple services it should be marked as experimental. Use the templates in the content guidelines to do this.
 
-## 3​. Publishing your work
+## Publishing your work
 
 Once you’re ready you can submit your work for publishing. 
 
