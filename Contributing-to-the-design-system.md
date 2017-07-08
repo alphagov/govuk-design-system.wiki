@@ -8,7 +8,7 @@ If you spot something that's wrong with the design system, whether it's faulty c
 
 # 2. Joining a discussion
 
-Every page of the design system links to an associated discussion on GitHub. You'll find these in the [discussions project](https://github.com/alphagov/govuk-design-system/projects/2).
+Every page of the design system has an associated discussion on GitHub. You'll find these in the [discussions project](https://github.com/alphagov/govuk-design-system/projects/2).
 
 # 3. Contributing to an existing pattern
 
