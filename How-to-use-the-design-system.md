@@ -1,5 +1,7 @@
 Use the design system to quickly design user-centred services for GOV.UK.
 
+If you're using GOV.UK Frontend or the GOV.UK Prototype Kit, you can use the code from any examples in the design system.
+
 ### Do I have to use the design system?
 
 All services on GOV.UK must meet the Digital Service Standard. Point 13 of the standard says you must make the user experience consistent with GOV.UK.
