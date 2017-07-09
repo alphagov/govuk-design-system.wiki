@@ -4,6 +4,7 @@
 
 * [Contributing something to the design system](https://github.com/alphagov/govuk-design-system/wiki/Contributing-something-to-the-design-system)
 * [Supporting the design system](https://github.com/alphagov/govuk-design-system/wiki/Supporting-the-design-system)
+* [The design system and service assessments](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-and-service-assessments)
 
 ## People
 
