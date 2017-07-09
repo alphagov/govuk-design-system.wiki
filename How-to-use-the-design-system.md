@@ -1,6 +1,6 @@
+Use the design system to quickly design user-centred services for GOV.UK.
 
-
-## Do I have to use the design system?
+### Do I have to use the design system?
 
 All services on GOV.UK must meet the Digital Service Standard. Point 13 of the standard says you must make the user experience consistent with GOV.UK.
 
@@ -11,7 +11,7 @@ The best way to meet point 13 is to use the design system.
 [Find out more about the Digital Service Standard](https://www.gov.uk/service-manual/service-standard)
 
 
-## Can I adapt elements of the design system?
+### Can I adapt elements of the design system?
 
 Yes, if doing so means that the needs of your users are better met. 
 
