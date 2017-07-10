@@ -6,12 +6,11 @@ The purpose of the group is to ensure that the design system continues to meet t
 
 They do this by:
 
-- agreeing the criteria that contributions must meet
-- making recommendations on how contributions can be improved
+- establishing acceptance criteria for new styles, components and patterns
+- reviewing pull requests and issues labelled 'for-working-group'
+- reviewing new ideas for the design system
 - resolving queries escalated to them by the support team
 - representing the needs of users from their department
-- approving new ideas for the design system
-- approving pull requests
 
 The members of the working group are nominated by the departmental Heads of Design.
 
