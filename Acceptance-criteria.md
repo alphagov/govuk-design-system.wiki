@@ -10,3 +10,5 @@ A new style, component or pattern must be:
 - **accessible:** it can be used by people with disabilities
 - **compositional:** it's composed from existing elements of the design system
 - **standardised:** it follows our documentation and coding standards
+
+- [Coding standards](https://github.com/alphagov/govuk-frontend/blob/master/docs/coding-standards/index.md)
