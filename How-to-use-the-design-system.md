@@ -1,16 +1,18 @@
-Use the design system to quickly design user-centred services for GOV.UK.
+### How do I use the design system?
 
-If you're using GOV.UK Frontend or the GOV.UK Prototype Kit, you can use the code from any examples in the design system.
+Use the design system to quickly design services that are consistent with GOV.UK.
+
+If you're using [GOV.UK Frontend](https://github.com/alphagov/govuk-frontend) or the [GOV.UK Prototype Kit](https://govuk-prototype-kit.herokuapp.com/docs), you can copy the code from any of the examples in the design system.
 
 ### Do I have to use the design system?
 
-All services on GOV.UK must meet the Digital Service Standard. Point 13 of the standard says you must make the user experience consistent with GOV.UK.
+Yes, if you're building a public-facing service for GOV.UK. 
+
+All services on GOV.UK must meet the [Digital Service Standard](https://www.gov.uk/service-manual/service-standard). Point 13 of the standard says you must make the user experience consistent with GOV.UK.
+
+The best way to do is to use the design system.
 
 In particular, all services on GOV.UK must use the GOV.UK crown and logotype in the header, and the GDS Transport typeface.
-
-The best way to meet point 13 is to use the design system.
-
-[Find out more about the Digital Service Standard](https://www.gov.uk/service-manual/service-standard)
 
 
 ### Can I adapt elements of the design system?
