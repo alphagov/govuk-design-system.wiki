@@ -14,7 +14,6 @@ The best way to do is to use the design system.
 
 In particular, all services on GOV.UK must use the GOV.UK crown and logotype in the header, and the GDS Transport typeface.
 
-
 ### Can I adapt elements of the design system?
 
 Yes, if doing so means that the needs of your users are better met. 
@@ -24,5 +23,13 @@ You’ll need to be able to demonstrate this if your service is being assessed.
 The best way to do this is to contribute your improvements back into the design system, in the form of feedback or pull requests.
 
 [Find out more about contributing to the design system](https://github.com/alphagov/govuk-design-system/wiki/Contributing-something-to-the-design-system)
+
+### How up to date does the design of my service need to be?
+
+Teams should update their service to use the latest version of the design system prior to their beta or live assessment.
+
+However, you will not be expected to have updated to any version released in the 3 months leading up to an assessment.
+
+Teams should have a plan for continuing to update the design of their service throughout the beta and live phases.
 
 
