@@ -1,4 +1,4 @@
-This guide explains the criteria that resources must meet before they can be published in the design system.
+This guide explains the criteria that something must meet before it can be published in the design system.
 
 A new style, component or pattern must be:
 
