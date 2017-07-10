@@ -11,4 +11,6 @@ A new style, component or pattern must be:
 - **compositional:** it's composed from existing elements of the design system
 - **standardised:** it follows our documentation and coding standards
 
+### Standards
+
 - [Coding standards](https://github.com/alphagov/govuk-frontend/blob/master/docs/coding-standards/index.md)
