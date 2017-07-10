@@ -1,10 +1,10 @@
 The design system team is part of the Government Digital Service.
 
-The team is responsible for supporting and developing the GOV.UK design system and is split into the following functions:
+The team is responsible for supporting and developing the GOV.UK design system and has the following functions:
 
-- **support:** supporting people who are using the design system
-- **patterns:** developing new styles, components and patterns
+- **design:** developing new styles, components and patterns
 - **product:** developing new features for the design system
+- **community:** user support and engagement
 
 ## The team
 
