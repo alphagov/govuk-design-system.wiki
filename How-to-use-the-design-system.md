@@ -1,4 +1,4 @@
-The GOV.UK design system contains the styles, components and patterns you need to design user-centred services for GOV.UK.
+The GOV.UK design system contains styles, components and patterns for designing user-centred government services.
 
 ### How do I use the design system?
 
