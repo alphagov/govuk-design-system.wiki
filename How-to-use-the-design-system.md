@@ -34,6 +34,6 @@ Absolutely. If you've improved a component or pattern, or developed a new one th
 
 To meet [point 5 of the Digital Service Standard](https://www.gov.uk/service-manual/service-standard/iterate-and-improve-frequently) you need to be able to show that you can iterate and improve your service on a frequent basis.
 
-In particular the header, footer and basic styles should be kept as up-to-date as possible.
+This includes keeping the design of your service up-to-date with the rest of GOV.UK. In particular the header, footer and styles should be kept as up-to-date as possible.
 
 
