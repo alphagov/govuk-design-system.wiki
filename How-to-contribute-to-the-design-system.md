@@ -11,6 +11,8 @@ If you spot something that needs fixing you can **[report a bug or issue](https:
 
 If you have an idea for something that you think others would find useful, you can add it to the ideas column of our **[development project board](https://github.com/alphagov/govuk-design-system/projects/1)**.
 
+Someone from the team will get in touch for more information. 
+
 
 ## Join a discussion
 
