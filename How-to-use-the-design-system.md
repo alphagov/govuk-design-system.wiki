@@ -1,18 +1,20 @@
 The GOV.UK design system contains styles, components and patterns for designing user-centred government services.
 
-### How do I use the design system?
-
-If you're using the [GOV.UK Prototype Kit](https://govuk-prototype-kit.herokuapp.com/docs), you can copy the code from any of the examples straight into your prototypes.
-
-The code will also work directly in any services built using [GOV.UK Frontend](https://github.com/alphagov/govuk-frontend).
-
 ### Who is the design system for?
 
 It's for anyone developing services for GOV.UK.
 
-All services on GOV.UK must meet the [Digital Service Standard](https://www.gov.uk/service-manual/service-standard). To meet point 13 of the standard you must [make the user experience consistent with GOV.UK](https://www.gov.uk/service-manual/service-standard/make-the-user-experience-consistent-with-govuk).
+All services on GOV.UK must meet point 13 of the [Digital Service Standard](https://www.gov.uk/service-manual/service-standard), which says that you must [make the user experience consistent with GOV.UK](https://www.gov.uk/service-manual/service-standard/make-the-user-experience-consistent-with-govuk).
 
 The design system helps you do this.
+
+### How do I use the design system?
+
+All the styles, components and patterns come with coded examples, which you can use directly in your prototypes or services.
+
+**Designers:** use the [GOV.UK Prototype Kit](https://govuk-prototype-kit.herokuapp.com/docs)
+
+**Developers:** use [GOV.UK Frontend](https://github.com/alphagov/govuk-frontend)
 
 
 ### Can I adapt parts of the design system?
