@@ -23,12 +23,6 @@ You can adapt components and patterns (or develop your own) if it means that the
 
 You'll need to show in your service assessment how you've done this.
 
-### Can I contribute to the design system?
-
-Absolutely. If you've improved a component or pattern, or developed a new one that you think others would find useful, we'd love to hear from you.
-
-[Find out more about contributing to the design system](https://github.com/alphagov/govuk-design-system/wiki/Contributing-something-to-the-design-system)
-
 
 ### How up to date does the design of my service need to be?
 
@@ -37,3 +31,8 @@ To meet [point 5 of the Digital Service Standard](https://www.gov.uk/service-man
 This includes keeping the design of your service up-to-date with the rest of GOV.UK. In particular the header, footer and styles should be kept as up-to-date as possible.
 
 
+### Can I contribute to the design system?
+
+Absolutely. If you've improved a component or pattern, or developed a new one that you think others would find useful, we'd love to hear from you.
+
+[Find out more about contributing to the design system](https://github.com/alphagov/govuk-design-system/wiki/Contributing-something-to-the-design-system)
