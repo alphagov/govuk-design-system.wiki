@@ -1,18 +1,16 @@
-We welcome all contributions to the design system.
+There are lots of ways you can help to improve the design system.
 
-Here's how you can help:
 
-- [Raise an issue](https://github.com/alphagov/govuk-design-system/wiki/Contributing-to-the-design-system#raise-an-issue)
-- [Join a discussion](https://github.com/alphagov/govuk-design-system/wiki/Contributing-to-the-design-system#join-a-discussion)
-- [Contribute to a pattern](https://github.com/alphagov/govuk-design-system/wiki/Contributing-to-the-design-system#contribute-to-a-pattern)
-- [Suggest a new pattern](https://github.com/alphagov/govuk-design-system/wiki/Contributing-to-the-design-system#suggest-a-new-pattern)
-- [Develop a new pattern](https://github.com/alphagov/govuk-design-system/wiki/Contributing-to-the-design-system#develop-a-new-pattern)
 
----
+## Report a bug or issue
 
-## Raise an issue
+If you spot something that needs fixing you can **[report a bug or issue](https://github.com/alphagov/govuk-design-system/issues/new)**.
 
-If you spot a bug, typo or usability problem you can let us know by [raising an issue](https://github.com/alphagov/govuk-design-system/issues).
+
+## Suggest a new style, pattern or component
+
+If you have an idea for something that you think others would find useful, you can add it to the ideas column of our **[development project board](https://github.com/alphagov/govuk-design-system/projects/1)**.
+
 
 ## Join a discussion
 
