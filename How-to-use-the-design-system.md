@@ -4,7 +4,7 @@ The GOV.UK design system contains styles, components and patterns for designing 
 
 It's for anyone developing services for GOV.UK.
 
-All services on GOV.UK must meet point 13 of the [Digital Service Standard](https://www.gov.uk/service-manual/service-standard), which says that you must [make the user experience consistent with GOV.UK](https://www.gov.uk/service-manual/service-standard/make-the-user-experience-consistent-with-govuk).
+All services on GOV.UK must meet [point 13 of the Digital Service Standard](https://www.gov.uk/service-manual/service-standard/make-the-user-experience-consistent-with-govuk), which says that you must make the user experience consistent with GOV.UK.
 
 The design system helps you do this.
 
@@ -32,7 +32,7 @@ Absolutely. If you've improved a component or pattern, or developed a new one th
 
 ### How up to date does the design of my service need to be?
 
-To pass point 5 of the Digital Service Standard you need to be able to show that you can [iterate and improve your service on a frequent basis](https://www.gov.uk/service-manual/service-standard/iterate-and-improve-frequently).
+To meet [point 5 of the Digital Service Standard](https://www.gov.uk/service-manual/service-standard/iterate-and-improve-frequently) you need to be able to show that you can iterate and improve your service on a frequent basis.
 
 In particular the header, footer and basic styles should be kept as up-to-date as possible.
 
