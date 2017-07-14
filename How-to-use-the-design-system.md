@@ -19,7 +19,7 @@ The design system helps you do this.
 
 You can adapt components and patterns (or develop your own) if it means that the needs of your users are better met, and so long as the design is still consistent with GOV.UK.
 
-You'll need to show in your service assessment how done this.
+You'll need to show in your service assessment how you've done this.
 
 ### Can I contribute to the design system?
 
