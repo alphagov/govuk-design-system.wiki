@@ -7,30 +7,17 @@ There are lots of ways you can help to improve the design system.
 If you spot something that needs fixing you can **[report a bug or issue](https://github.com/alphagov/govuk-design-system/issues/new)**.
 
 
-## Suggest a new style, pattern or component
+## Suggest a new style, component or pattern
 
 If you have an idea for something that you think others would find useful, you can add it to the ideas column of our **[development project board](https://github.com/alphagov/govuk-design-system/projects/1)**.
 
 Someone from the team will get in touch for more information. 
 
-
-## Join a discussion
-
-Every page of the design system has an associated discussion on GitHub. You'll find these in the [Discussions project board](https://github.com/alphagov/govuk-design-system/projects/2).
-
-## Contribute to a pattern
+## Contribute to a style, component or pattern
 
 You can contribute directly to a style, component or pattern by [raising a pull request](https://github.com/alphagov/govuk-design-system/pulls).
 
-## Suggest a new pattern
 
-You can suggest a new style, component or pattern by adding it to the 'ideas' column of our [delivery project board](https://github.com/alphagov/govuk-design-system/projects/1).
-
-The [design system working group](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-working-group) regularly review suggestions and move them to the backlog if they meet the following criteria.
-
-- **unique:** it doesn’t already exist in the design system or delivery project board
-- **useful:** it's needed across multiple government services
-- **reusable:** it could be used in multiple contexts
 
 ## Develop a new pattern
 
