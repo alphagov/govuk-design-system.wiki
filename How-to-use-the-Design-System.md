@@ -2,7 +2,7 @@
 
 It's for anyone developing services for GOV.UK.
 
-The Design System helps you meet [point 13 of the Service Standard](https://www.gov.uk/service-manual/service-standard/make-the-user-experience-consistent-with-govuk), which says that you must make the user experience consistent with GOV.UK.
+The Design System helps you meet [point 13 of the Service Standard](https://www.gov.uk/service-manual/service-standard/make-the-user-experience-consistent-with-govuk), which says that you must make the user experience of your service consistent with GOV.UK.
 
 ### How do I use the example code in the Design System?
 
