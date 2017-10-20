@@ -7,14 +7,14 @@ If you spot something that needs fixing you can **[report a bug or issue](https:
 
 ### Propose a new style, component or pattern
 
-If you have an idea for something that you think others would find useful, you can add it to the 'Proposed' column of our **[project board](https://github.com/alphagov/govuk-design-system/projects/2)**.
+If you have an idea for a new style, component or pattern you can propose it by [raising an issue in GitHub](https://github.com/alphagov/govuk-design-system/issues/new).
 
-Proposals will be reviewed every fortnight - we may get in touch for more information.
+Proposals will be reviewed every fortnight - we may contact you for more information.
 
 If a proposal meet these criteria it will be added to our Backlog:
 
-** Useful: ** It meets user needs that are shared by multiple government services
-** Unique: ** It meets user needs that aren't currently met by the Design System
+- **Useful:** It meets user needs that are shared by multiple government services
+- **Unique:** It meets user needs that aren't currently met by the Design System
 
 
 ### Contribute to an existing style, component or pattern
