@@ -21,11 +21,11 @@ We'll review proposals every fortnight to check that they meet these criteria:
 - **Useful:** it meets user needs that are shared by multiple government services
 - **Unique:** it meets user needs that aren't currently met by the Design System
 
-We'll add any proposals that meet the criteria to [the 'Backlog' column on our project board](https://github.com/alphagov/govuk-design-system/projects/2).
+We'll add any proposals that meet the criteria to the 'Backlog' column on our [project board](https://github.com/alphagov/govuk-design-system/projects/2).
 
 ### Develop a new style, component or pattern
 
-Once something is ready to develop we'll move it to [the 'Ready' column on our project board](https://github.com/alphagov/govuk-design-system/projects/2)
+Once something is ready to develop we'll move it to the 'Ready' column on our [project board](https://github.com/alphagov/govuk-design-system/projects/2)
 
 If the issue has a 'help-wanted' label you can volunteer to develop it further.
 
