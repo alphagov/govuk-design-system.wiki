@@ -2,15 +2,12 @@
 
 ## Guides
 
-* [How to use the design system](https://github.com/alphagov/govuk-design-system/wiki/How-to-use-the-design-system)
-* [How to contribute to the design system](https://github.com/alphagov/govuk-design-system/wiki/How-to-contribute-to-the-design-system)
-* [How to support the design system](https://github.com/alphagov/govuk-design-system/wiki/How-to-support-the-design-system)
-
-## Standards
-
-* [Acceptance criteria](https://github.com/alphagov/govuk-design-system/wiki/Acceptance-criteria)
+- [How to use the design system](https://github.com/alphagov/govuk-design-system/wiki/How-to-use-the-design-system)
+- [How to contribute to the design system](https://github.com/alphagov/govuk-design-system/wiki/How-to-contribute-to-the-design-system)
+- [How to support the design system](https://github.com/alphagov/govuk-design-system/wiki/How-to-support-the-design-system)
+- [The Design System Standard](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-standard)
 
 ## Teams
 
-* [The design system team](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-team)
-* [The design system working group](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-working-group)
+- [The design system team](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-team)
+- [The design system working group](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-working-group)
