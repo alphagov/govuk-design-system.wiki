@@ -1,21 +1,20 @@
 There are lots of ways you can help improve the Design System.
 
-### Report a bug or issue
+### Report a bug
 
-If you spot something that needs fixing you can **[report a bug or issue](https://github.com/alphagov/govuk-design-system/issues/new)**.
+If you spot something that needs fixing you can [report a bug](https://github.com/alphagov/govuk-design-system-prototypes/issues/new?labels=Bug).
 
 
 ### Propose a new style, component or pattern
 
-If you have an idea for a new style, component or pattern you can propose it by [raising an issue in GitHub](https://github.com/alphagov/govuk-design-system/issues/new).
+If you have an idea you can [propose a new style, component or pattern](https://github.com/alphagov/govuk-design-system/issues/new).
 
-Proposals will be reviewed every fortnight - we may contact you for more information.
-
-If a proposal meet these criteria it will be added to our Backlog:
+We'll review proposals every fortnight to check that they meet these criteria:
 
 - **Useful:** It meets user needs that are shared by multiple government services
 - **Unique:** It meets user needs that aren't currently met by the Design System
 
+We'll add any proposals that meet the criteria to [our backlog](https://github.com/alphagov/govuk-design-system/projects/2).
 
 ### Contribute to an existing style, component or pattern
 
