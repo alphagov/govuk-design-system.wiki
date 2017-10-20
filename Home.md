@@ -5,6 +5,9 @@
 - [How to use the design system](https://github.com/alphagov/govuk-design-system/wiki/How-to-use-the-design-system)
 - [How to contribute to the design system](https://github.com/alphagov/govuk-design-system/wiki/How-to-contribute-to-the-design-system)
 - [How to support the design system](https://github.com/alphagov/govuk-design-system/wiki/How-to-support-the-design-system)
+
+## Standards
+
 - [The Design System Standard](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-standard)
 
 ## Teams
