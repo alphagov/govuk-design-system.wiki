@@ -33,4 +33,18 @@ Until the component or pattern has been shown to work in at least 3 services it 
 
 ### Reusable ###
 
-- It's
+- It can be easily reused or applied in different contexts
+
+### Responsive ###
+
+- It has been tested and shown to work on a range of devices and platforms
+
+### Considered ###
+
+- It's political, security and ethical implications have been thought about
+
+### Coded ###
+
+- All front-end code is performant, accessible and responsive
+- It uses GOV.UK Frontend
+
