@@ -1,11 +1,11 @@
 This guide explains the criteria that something must meet before it can be published in the design system.
 
-## Proposal criteria ##
+## Backlog criteria ##
 
 Before something is added to the Design System backlog it must meet these criteria:
 
-- **Unique** It doesn't already exist in the Design System
-- **Useful** It addresses user needs that are common to multiple government services
+- **Unique:** It doesn't already exist in the Design System
+- **Useful:** It addresses user needs that are common to multiple government services
 
 ## Publishing criteria ##
 
