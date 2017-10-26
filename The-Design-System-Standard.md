@@ -2,13 +2,10 @@ This guide explains the criteria that something must meet before it can be publi
 
 ## Proposal criteria ##
 
-A proposed component or pattern must meet these criteria before it's considered for the Design System:
+Before something is added to the Design System backlog it must meet these criteria:
 
-### Unique ###
-The proposed component or pattern meets a user need which isn’t currently met by the Design System.
-
-### Useful ### 
-The proposed component or pattern addresses user needs that are common to multiple services.
+- **Unique** It doesn't already exist in the Design System
+- **Useful** It addresses user needs that are common to multiple government services
 
 ## Publishing criteria ##
 
