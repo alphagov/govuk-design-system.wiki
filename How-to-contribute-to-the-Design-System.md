@@ -16,10 +16,7 @@ You can contribute to an existing style, component or pattern by:
 
 If you have an idea you can [propose a new style, component or pattern](https://github.com/alphagov/govuk-design-system/issues/new).
 
-We'll review proposals every fortnight to check that they meet these criteria:
-
-- **Useful:** it meets user needs that are shared by multiple government services
-- **Unique:** it meets user needs that aren't currently met by the Design System
+We'll review proposals every fortnight to check that they meet the [Design System Standard](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-standard)
 
 We'll add any proposals that meet the criteria to the 'Backlog' column on our [project board](https://github.com/alphagov/govuk-design-system/projects/2).
 
