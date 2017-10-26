@@ -2,10 +2,10 @@ This guide explains the criteria that something must meet before it can be publi
 
 ## Backlog criteria ##
 
-Before something is added to the Design System backlog it must meet these criteria:
+Before something is added to the Design System backlog it must be:
 
-- **Unique:** It doesn't already exist in the Design System
-- **Useful:** It addresses user needs that are common to multiple government services
+- **unique:** it doesn't already exist in the Design System
+- **useful:** it addresses user needs that are common to multiple government services
 
 ## Publishing criteria ##
 
