@@ -3,7 +3,7 @@ This guide explains the criteria that something must meet before it can be publi
 Before something is added to the Design System backlog it must be:
 
 - **unique:** it doesn't already exist in the Design System
-- **useful:** it's of value to multiple government services
+- **useful:** it would be of value to many government services
 
 
 Before something is published in the Design System it must be:
