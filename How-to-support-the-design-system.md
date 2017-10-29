@@ -1,6 +1,8 @@
-The design system is supported day-to-day by the [design system team](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-team). We also welcome offers of support from the community.
+The Design System is supported day-to-day by the [Design System team](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-team). 
 
-Here's how you can support the design system:
+We also welcome offers of support from the community.
+
+Here's how you can support the Design System:
 
 ### 1. Monitor our support channels
 
