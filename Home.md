@@ -8,9 +8,9 @@
 
 ## Standards
 
-- [The Design System Standard](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-standard)
+- [The Design System standard](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-standard)
 
 ## Teams
 
-- [The design system team](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-team)
-- [The design system working group](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-working-group)
+- [The Design System team](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-team)
+- [The Design System working group](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-working-group)
