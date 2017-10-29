@@ -6,7 +6,7 @@ The purpose of the group is to ensure that the Design System continues to meet t
 
 They do this by:
 
-- developing the Design System standard
+- developing the [Design System standard](https://github.com/alphagov/govuk-design-system/wiki/The-Design-System-Standard)
 - reviewing new proposals against that standard
 - approving new styles, components and patterns
 - resolving queries escalated to them by the Design System team
