@@ -1,8 +1,6 @@
 The character count component lets users know how many characters they can enter into a textarea and gives them feedback as they are typing on how many characters they have left.
 
-![Image](https://i.snag.gy/zNDK3M.jpg)
-
-
+![The character count component](https://i.snag.gy/pu93kx.jpg)
 
 ## The users
 
