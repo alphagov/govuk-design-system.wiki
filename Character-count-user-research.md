@@ -1,4 +1,4 @@
-# Overview
+The character count component lets users know how many characters they can enter into a textarea and gives them feedback as they are typing on how many characters they have left.
 
 We tested the character count component with 17 users in total.
 
@@ -11,41 +11,29 @@ The following devices were used during the research:
 - Desktop (windows), laptop (windows), iPhone, Android, iPad
 - JAWS, Voiceover (iPhone and iPad), Zoomtext 10, physical magnifier
 
-# About the character count component
-
-A character count component lets users know how many characters they can enter into a textarea and gives them feedback as they are typing on how manay characters they have left.
+# The research task
 
 For the purpose of the user research we set an unrealistically low limit, as we wanted to get the users to reach and potentially go past the limit for the sake of fully testing the component. 
 
 We used the character count component at three different points in the test prototype. We gave our participants scenarios that would get them to exceed the limit that we had set.
 
-# Our research findings
+## The research findings
 
 Overall the character count tested very well with most participants. But we did have some interesting results, especially with the highlighting feature.
 
-## Increased understanding after each use
-
 Users appeared more confident about how the character count worked the second time they interacted with it. At first some of the users were unsure what the highlighted text meant, but it didn’t stop them from continuing with the task.
-
-## Not everyone noticed the character count at first, but it didn't stop them
 
 Some users only acknowledged the character count after they had gone past the set limit or when an error message prompted them after they clicked 'continue'. However, both groups were able to amend the amount of characters they had put in and continue with the task.
 
 We feel this is acceptable, as drawing too much attention to the component may actually distract users from completing their primary task.
 
-# Accessibility user testing
-
 The component has been through one initial round of testing with different assistive technologies and users with access needs. So far it has tested well with users. 
 
 The component has been set to ARIA polite for screen reader users, so that the counting message that is read out the user will only do so when they stop typing. We have discussed if there's value in setting a delay for when this message is read out. More research is required here.
 
-# Edge cases and other findings
+One user thought that the highlighted text meant that they had misspelled a word. This was unexpected and valuable for us to hear, however so far it's an isolated example. The text highlighting is the feature that we're least certain about and one that future research should focus on.
 
-One user thought that the highlighted text meant that they had misspelled a word. This was unexpected and valuable for us to hear, however so far it's an isolated example. 
-
-The text highlighting is the feature that we're least certain about and one that future research should focus on.
-
-# Summary
+## Summary
 
 - the component did not stop users from completing the primary task
 - users were able to correct themselves when they went over the limit
@@ -53,7 +41,7 @@ The text highlighting is the feature that we're least certain about and one that
 - some users were unsure about what the highlighting feature was for
 - some users did not always notice the message positioned under the textarea
 
-# Outstanding research required
+## Outstanding research required
 
 - additional testing with Dragon and VoiceOver on tablet
 - testing around the highlighting feature
