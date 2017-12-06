@@ -11,7 +11,7 @@ The following devices were used during the research:
 - Desktop (windows), laptop (windows), iPhone, Android, iPad
 - JAWS, Voiceover (iPhone and iPad), Zoomtext 10, physical magnifier
 
-# The research task
+## The research task
 
 For the purpose of the user research we set an unrealistically low limit, as we wanted to get the users to reach and potentially go past the limit for the sake of fully testing the component. 
 
