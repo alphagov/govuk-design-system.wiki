@@ -19,4 +19,4 @@
 
 Research into specific styles, components and patterns:
 
-- [Character count]()
+- [Character count](https://github.com/alphagov/govuk-design-system/wiki/Character-count-user-research)
