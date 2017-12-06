@@ -33,13 +33,19 @@ Some users only acknowledged the character count after they had gone past the se
 
 We feel this is acceptable, as drawing too much attention to the component may actually distract users from completing their primary task.
 
+### Assistive technology
+
 ![Testing the component with assistive technology](https://i.snag.gy/zX7HOQ.jpg)
 
 The component has been through one initial round of testing with different assistive technologies and users with access needs. So far it has tested well with users. 
 
 The component has been set to ARIA polite for screen reader users, so that the counting message that is read out the user will only do so when they stop typing. We have discussed if there's value in setting a delay for when this message is read out. More research is required here.
 
+### Highlighting text over the limit
+
 One user thought that the highlighted text meant that they had misspelled a word. This was unexpected and valuable for us to hear, however so far it's an isolated example. The text highlighting is the feature that we're least certain about and one that future research should focus on.
+
+![Highlighting text that's over the character limit](https://i.snag.gy/Td0n7F.jpg)
 
 ## Summary
 
