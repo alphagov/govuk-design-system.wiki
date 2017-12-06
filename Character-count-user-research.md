@@ -23,6 +23,8 @@ For the purpose of the user research we set an unrealistically low limit, as we 
 
 We used the character count component at three different points in the test prototype. We gave our participants scenarios that would get them to exceed the limit that we had set.
 
+![testing the component on a mobile device](https://i.snag.gy/bZYWpP.jpg)
+
 ## The research findings
 
 Overall the character count tested very well with most participants. But we did have some interesting results, especially with the highlighting feature.
@@ -32,6 +34,8 @@ Users appeared more confident about how the character count worked the second ti
 Some users only acknowledged the character count after they had gone past the set limit or when an error message prompted them after they clicked 'continue'. However, both groups were able to amend the amount of characters they had put in and continue with the task.
 
 We feel this is acceptable, as drawing too much attention to the component may actually distract users from completing their primary task.
+
+![Testing the component with assistive technology](https://i.snag.gy/zX7HOQ.jpg)
 
 The component has been through one initial round of testing with different assistive technologies and users with access needs. So far it has tested well with users. 
 
