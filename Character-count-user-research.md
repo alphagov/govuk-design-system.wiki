@@ -1,5 +1,7 @@
 The character count component lets users know how many characters they can enter into a textarea and gives them feedback as they are typing on how many characters they have left.
 
+## The users
+
 We tested the character count component with 17 users in total.
 
 - Session 1 and 2: 7 users that confident or expert level digital users
@@ -48,7 +50,7 @@ One user thought that the highlighted text meant that they had misspelled a word
 - testing delaying the message read out to screen reader users
 - testing with users with dyslexia and autism
 
-# Device testing
+## Devices tested
 
 - Chrome, Firefox, Safari (desktop) - latest version at the time of writing
 - Internet Explorer 11, 10, 9, 8, 7
