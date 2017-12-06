@@ -14,3 +14,9 @@
 
 - [The Design System team](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-team)
 - [The Design System working group](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-working-group)
+
+## Research
+
+Research into specific styles, components and patterns:
+
+- [Character count]()
