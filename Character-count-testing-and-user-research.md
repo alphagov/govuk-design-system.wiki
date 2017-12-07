@@ -4,6 +4,7 @@ The character count component lets users know how many characters they can enter
 
 - [You can try a demo of the component here](https://govuk-charcount-prototype.herokuapp.com/)
 - [The code for this component is available on GitHub](https://github.com/alphagov/ds-character-count)
+- [Read the guidance for this component](https://paper.dropbox.com/doc/Character-count-o0k5KMCzdnwMrnE1IPwaR)
 
 The component has been tested on the following:
 
