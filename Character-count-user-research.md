@@ -5,6 +5,20 @@ The character count component lets users know how many characters they can enter
 - [You can try a demo of the component here](https://govuk-charcount-prototype.herokuapp.com/)
 - [The code for this component is available on GitHub](https://github.com/alphagov/ds-character-count)
 
+This component has been tested on the following browsers, devices and assistive technologies:
+
+- Chrome, Firefox, Safari (desktop) - latest version at the time of writing
+- Internet Explorer 11, 10, 9, 8, 7
+- Microsoft Edge 14, 15
+- Android Galaxy S8, Pixel 8, Nexus 7: Chrome and Firefox
+- iPhone 6, iPhone 5s: Safari, Chrome
+- Jaws 14/15 + IE11 + Windows 7
+- Jaws 17/18 + IE11 + Windows 10
+- NVDA + Firefox (latest version at time of writing) + Windows 10
+- VoiceOver + Safari + iOS 10.3.2 + iPhone 5s 
+- VoiceOver + Safari + Mac OS 10.11.6
+- Dragon NaturallySpeaking 13
+- Zoomtext 10
 
 ## The users
 
@@ -65,21 +79,3 @@ One user thought that the highlighted text meant that they had misspelled a word
 - testing around the highlighting feature
 - testing delaying the message read out to screen reader users
 - testing with users with dyslexia and autism
-
-## Devices tested
-
-- Chrome, Firefox, Safari (desktop) - latest version at the time of writing
-- Internet Explorer 11, 10, 9, 8, 7
-- Microsoft Edge 14, 15
-- Android Galaxy S8, Pixel 8, Nexus 7: Chrome and Firefox
-- iPhone 6, iPhone 5s: Safari, Chrome
-
-Assitive technology that the component has been tested with: 
-
-- Jaws 14/15 + IE11 + Windows 7
-- Jaws 17/18 + IE11 + Windows 10
-- NVDA + Firefox (latest version at time of writing) + Windows 10
-- VoiceOver + Safari + iOS 10.3.2 + iPhone 5s 
-- VoiceOver + Safari + Mac OS 10.11.6
-- Dragon NaturallySpeaking 13
-- Zoomtext 10
