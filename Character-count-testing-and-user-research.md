@@ -20,7 +20,7 @@ The component has been tested on the following:
 - Dragon NaturallySpeaking 13
 - Zoomtext 10
 
-## The users
+## User research
 
 We tested the character count component with 17 users in total.
 
