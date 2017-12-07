@@ -10,8 +10,8 @@ The character count component lets users know how many characters they can enter
 
 We tested the character count component with 17 users in total.
 
-- Session 1 and 2: 7 users that confident or expert level digital users
-- Session 3: 7 users that are low confident digital users
+- Session 1 and 2: 7 confident or expert level digital users
+- Session 3: 7 low confidence digital users
 - Session 4 and 5: 4 users with access needs
 
 The following devices were used during the research:
