@@ -35,9 +35,9 @@ The following devices were used during the research:
 
 ## The research task
 
-For the purpose of the user research we set an unrealistically low limit, as we wanted to get the users to reach and potentially go past the limit for the sake of fully testing the component. 
+For the purpose of the user research we set an unrealistically low character limit, as we wanted to get the users to reach and potentially go past the limit for the sake of fully testing the component. 
 
-We used the character count component at three different points in the test prototype. We gave our participants scenarios that would get them to exceed the limit that we had set.
+We used the character count component at three different points in a test prototype. We gave our participants scenarios that would get them to exceed the limit that we had set.
 
 ![testing the component on a mobile device](https://i.snag.gy/bZYWpP.jpg)
 
@@ -61,7 +61,7 @@ The component has been set to ARIA polite for screen reader users, so that the c
 
 ### Highlighting text over the limit
 
-One user thought that the highlighted text meant that they had misspelled a word. This was unexpected and valuable for us to hear, however so far it's an isolated example. The text highlighting is the feature that we're least certain about and one that future research should focus on.
+One user thought that the highlighted text meant that they had misspelled a word. This was unexpected and useful for us to hear, however so far it's an isolated example. Text highlighting is the feature that we're least certain about and one that future research should focus on.
 
 ![Highlighting text that's over the character limit](https://i.snag.gy/Td0n7F.jpg)
 
@@ -71,11 +71,13 @@ One user thought that the highlighted text meant that they had misspelled a word
 - users were able to correct themselves when they went over the limit
 - users showed an increased understanding of the character count after repeated use
 - some users were unsure about what the highlighting feature was for
-- some users did not always notice the message positioned under the textarea
+- some users did not initially notice the message positioned under the textarea
 
-## Outstanding research required
+## Further research
+
+Further research should focus on:
 
 - additional testing with Dragon and VoiceOver on tablet
-- testing around the highlighting feature
-- testing delaying the message read out to screen reader users
+- testing of the highlighting feature
+- testing delaying the message that's read out to screen reader users
 - testing with users with dyslexia and autism
