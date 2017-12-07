@@ -31,17 +31,6 @@ Assistive technology that the component has been tested with:
 - VoiceOver + Safari + Mac OS 10.11.6
 - Dragon NaturallySpeaking 13
 
-## Preventing non-numeric input
-
-Browsers do not support preventing users from entering non-numeric characters in inputs. Doing so would be a form of progressive enhancement to provide instantaneous feedback to user when they make a mistake.
-
-A script helper in this component prevents non-numeric input, including currency symbols. This can be considered a form of progressive enhancement to help users to avoid mistakes. 
-
-For non-JS users the form field continues to function as normal.
-
-To use this helper, install the numeric input component or include numeric-input.js on the page and include the attribute data-non-numeric on the input.
-
- 
 Notes
 
 The component uses input type=”text” rather than `type=number` to ensure that all users can enter the decimal symbol. 
