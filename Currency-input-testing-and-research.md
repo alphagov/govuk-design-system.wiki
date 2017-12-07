@@ -30,8 +30,3 @@ Assistive technology that the component has been tested with:
 - VoiceOver + Safari + iOS 10.3.2 + iPhone 5s 
 - VoiceOver + Safari + Mac OS 10.11.6
 - Dragon NaturallySpeaking 13
-
-Notes
-
-The component uses input type=”text” rather than `type=number` to ensure that all users can enter the decimal symbol. 
-
