@@ -3,6 +3,8 @@ The currency input component helps users enter an amount of money in a specified
 ![Image of currency input component](https://i.snag.gy/Q1Jn87.jpg)
 
 - [Try a demo of the currency input component](https://govuk-currency-input.herokuapp.com/)
+- [Get the code for this component on GitHub](https://github.com/hannalaakso/accessible-currency-input)
+- [Read the guidance for this component on Dropbox Paper](https://paper.dropbox.com/doc/Currency-input-Zsbea0fAPzUXbYOSYcieW)
 
 ## User research
 
