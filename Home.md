@@ -8,7 +8,7 @@
 
 ## Standards
 
-- [The Design System standard](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-standard)
+- [The Design System Standard](https://github.com/alphagov/govuk-design-system/wiki/The-design-system-standard)
 
 ## Teams
 
