@@ -2,6 +2,8 @@ The currency input component helps users enter an amount of money in a specified
 
 ![Image of currency input component](https://i.snag.gy/Q1Jn87.jpg)
 
+- [Try a demo of the currency input component](https://govuk-currency-input.herokuapp.com/)
+
 ## User research
 
 We carried out research lab sessions in autumn 2017 with various different types of users. All users knew to enter the data in numbers and without the addition of a currency symbol.
