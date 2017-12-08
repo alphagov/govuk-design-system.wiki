@@ -7,11 +7,13 @@ Before being considered for inclusion in the Design System, components and patte
 
 Before publication into the Design System, components and patterns must be:
 
-- **Usable** - It’s been tested and shown to work with a representative sample of users.
-- **Standardised** - Guidance and copy contained in examples must follow the GOV.UK style guide.
-- **Consistent** - It uses existing styles and components in the Design System where relevant.
-- **Inclusive** - It can be used by everyone, including people with disabilities. 
-- **Versatile** - It can be easily reused in different services.
-- **Considered** - Political, security and ethical implications have been thought about. 
-- **Coded** - Components must have production-ready code in GOV.UK Frontend or - if this is not possible - in their own publicly-accessible repository.
-- **Tested** - It’s been tested and shown to work with a range of browsers, assistive technologies and devices.
+| Standard     | Description |
+| :----------- | :---------- |
+| Usable       | It’s been tested and shown to work with a representative sample of users. |
+| Standardised | Guidance and copy contained in examples follows the GOV.UK style guide. |
+| Consistent   | It uses existing styles and components in the Design System where relevant. |
+| Inclusive    | It can be used by everyone, including people with disabilities. |
+| Versatile    | It can be easily reused in different services. |
+| Considered   | Political, security and ethical implications have been thought about. |
+| Coded        | Components must have production-ready code in GOV.UK Frontend or - if this is not possible - in their own publicly-accessible repository. |
+| Tested       | It’s been tested and shown to work with a range of browsers, assistive technologies and devices. |
