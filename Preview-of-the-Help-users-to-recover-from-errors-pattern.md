@@ -46,6 +46,8 @@ Only show the error messages when they click the ‘continue’ or ‘submit’ 
 
 Client side validation works in the browser, using either JavaScript or HTML. 
 
+Do not add client-side validation unless you have found a clear need for it in your user research.
+
 Even if you have client side validation, you must always validate a form on the server side as well. Because users can bypass client side validation, or it can just fail to work.
 
 Make sure your server side and client side validation rules do not conflict.
