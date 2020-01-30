@@ -55,5 +55,5 @@ HTML5 validation is a type of client side validation built into browsers. Do not
 
 To avoid HTML5 validation:
 
-add `novalidate` to your form tags
-do not add `required` to your input fields
+- add `novalidate` to your form tags
+- do not add `required` to your input fields
