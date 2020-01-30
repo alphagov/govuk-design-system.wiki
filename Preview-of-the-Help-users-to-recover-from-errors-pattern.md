@@ -1,3 +1,5 @@
+> This is a preview of a new pattern, for review by the Design System working group by 13 February 2020.
+
 
 # Help users to recover from errors (validation)
 
