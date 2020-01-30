@@ -28,11 +28,11 @@ If the user's answers fail validation:
 
 - show them the page again, with the form fields as the user filled them in
 - add ‘Error: ’ to the beginning of the `<title>` so screen readers read it out as soon as possible
-- show an [error summary](../components/error-summary/) at the top of a page
+- show an [error summary](https://design-system.service.gov.uk/components/error-summary/) at the top of a page
 - move keyboard focus to the error summary
-- show [error messages](../components/error-messages/) next to inputs with errors
+- show [error messages](https://design-system.service.gov.uk/components/error-message/) next to inputs with errors
 
-Read guidance on [writing good error messages](../error-message#be-clear-and-concise).
+Read guidance on [writing good error messages](https://design-system.service.gov.uk/components/error-message#be-clear-and-concise).
 
 Unless your user research tells you there’s a good reason to do so, don’t show the error message:
 
